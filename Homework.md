@@ -8,7 +8,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * [https://editor.p5js.org/FProph/sketches/m3sMKnzYl](https://editor.p5js.org/FProph/sketches/m3sMKnzYl) - NAP
 * [Faces](https://editor.p5js.org/nighted/full/zMrxfGs5x) - Victor
 * [Geometric Landscape #3](https://editor.p5js.org/rdnotebook/sketches/Hb_F2oZoC) - Robert
-* [seseiiiisis]https://editor.p5js.org/tangyiiyuan/full/4YKF-Pj3I - Ewan
+* https://editor.p5js.org/tangyiiyuan/full/4YKF-Pj3I - Ewan
 
 #### Questions
 * My question - Name
