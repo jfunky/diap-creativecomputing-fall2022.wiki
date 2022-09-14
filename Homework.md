@@ -16,7 +16,9 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 ### Homework #2 Due: September 14
 * [Link text](link) - Name
 * [Crazy Squares](https://editor.p5js.org/adrianrjones/sketches/SfCkBZR4C) - Adrian
+* [Sound Animation](https://editor.p5js.org/Wenjun/sketches/dbngGu5-m) - Wenjun
 
 #### Questions
-* 
+* I use getLevel() to get data from the audio base on volume. Can I get data from the audio base on the pitch as well? - Wenjun
+
 
