@@ -21,6 +21,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * [Green Field](https://editor.p5js.org/rdnotebook/sketches/NRyZYolJO) - Robert
 * [Outside vs Inside](https://editor.p5js.org/nighted/full/zMrxfGs5x) - Victor
 * https://editor.p5js.org/tangyiiyuan/sketches/3Ej49W2pd - Ewan
+* [PsudoPsychoLandscape SPOTLIGHT] (https://editor.p5js.org/eltib22/sketches/BhOL4CaBe) - GB
 
 #### Questions
 * I use getLevel() to get data from the audio base on volume. Can I get data from the audio base on the pitch as well? - Wenjun
