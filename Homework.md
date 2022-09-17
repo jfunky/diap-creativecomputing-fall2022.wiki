@@ -27,3 +27,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * I use getLevel() to get data from the audio base on volume. Can I get data from the audio base on the pitch as well? - Wenjun
 
 
+### Homework #3 Due: September 21
+* 
+
+#### Questions
