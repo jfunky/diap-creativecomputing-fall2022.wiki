@@ -29,6 +29,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 
 ### Homework #3 Due: September 21
 * [NaN Bubble](https://editor.p5js.org/Wenjun/sketches/TYaCdtpUl) - Wenjun
+* [Bouncing random circles] (https://editor.p5js.org/adrianrjones/sketches/-RQ3cSyzZ) - Adrian
 
 #### Questions
 * I tried to change the background color from black to white then rebounce to black as a loop. It was not successful and accidentally I got the current effect. It looks cool but I don't know what's happening. The console.log shows "NaN"  - Wenjun
