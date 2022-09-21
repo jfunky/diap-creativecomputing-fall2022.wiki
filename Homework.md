@@ -31,6 +31,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * [NaN Bubble](https://editor.p5js.org/Wenjun/sketches/TYaCdtpUl) - Wenjun
 * [Bouncing random circles] (https://editor.p5js.org/adrianrjones/sketches/-RQ3cSyzZ) - Adrian
 * [Rainy Day](https://editor.p5js.org/FProph/sketches/sb6I3dO3D) - Nathaniel
+* [The Dog Is Not Lazy, The Dog Is Just Tired](https://editor.p5js.org/rdnotebook/sketches/uRhOtgz_c) - Robert
 
 #### Questions
 * I tried to change the background color from black to white then rebounce to black as a loop. It was not successful and accidentally I got the current effect. It looks cool but I don't know what's happening. The console.log shows "NaN"  - Wenjun
