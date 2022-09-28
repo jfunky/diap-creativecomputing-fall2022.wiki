@@ -44,7 +44,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * [Image overlay using random images from picsum](https://editor.p5js.org/adrianrjones/sketches/Vml2NWaIU) - Adrian
 * [Sound Board](https://editor.p5js.org/FProph/sketches/MyyKztva1) - Nathaniel
 * [Lazy Days](https://editor.p5js.org/rdnotebook/sketches/V04roF9jN) - Robert
-* [Cat Draw] (https://editor.p5js.org/nighted/sketches/4k4rAad0S) - Victor
+* [Cat Draw](https://editor.p5js.org/nighted/sketches/4k4rAad0S) - Victor
 * https://editor.p5js.org/tangyiiyuan/sketches/qB6V85715 - Ewan
 
 #### Questions
