@@ -42,6 +42,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 ### Homework #4 Due: September 28
 * [Random Animals With Random Sounds](https://editor.p5js.org/Wenjun/sketches/OzXhY4HMh) - Wenjun
 * [Image overlay using random images from picsum](https://editor.p5js.org/adrianrjones/sketches/Vml2NWaIU) - Adrian
+* [Sound Board](https://editor.p5js.org/FProph/sketches/MyyKztva1) - Nathaniel
 
 #### Questions
 * I tried to use a for loop to load 3 random images, but it showed the same 3 random images. How should I use a for loop to load different random images? Can I define a function to refresh the webpage to get new random images rather than press the play button in the p5 editor? How can I only loop the background color but not affects the images?
