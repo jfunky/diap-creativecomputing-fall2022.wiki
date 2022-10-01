@@ -1,17 +1,35 @@
 Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links & any questions!
 
-### Homework #1 Due: September 7
-* [Link text](link) - Name
-* [GB GeoPsychoPseudoLandscape](https://editor.p5js.org/eltib22/sketches/UicxgytAl) - GB
-* [https://editor.p5js.org/Wenjun/sketches/dbngGu5-m](https://editor.p5js.org/Wenjun/sketches/dbngGu5-m) - Wenjun
-* [https://editor.p5js.org/adrianrjones/sketches/9QAaA2qXc](https://editor.p5js.org/adrianrjones/sketches/9QAaA2qXc) - Adrian
-* [https://editor.p5js.org/FProph/sketches/m3sMKnzYl](https://editor.p5js.org/FProph/sketches/m3sMKnzYl) - NAP
-* [Faces](https://editor.p5js.org/nighted/full/zMrxfGs5x) - Victor
-* [Geometric Landscape #3](https://editor.p5js.org/rdnotebook/sketches/Hb_F2oZoC) - Robert
-* https://editor.p5js.org/tangyiiyuan/sketches/4YKF-Pj3I - Ewan
+### Homework #5 Due: October 12
+* 
 
 #### Questions
-* My question - Name
+* 
+
+
+### Homework #4 Due: September 28
+* [Random Animals With Random Sounds](https://editor.p5js.org/Wenjun/sketches/OzXhY4HMh) - Wenjun
+* [Image overlay using random images from picsum](https://editor.p5js.org/adrianrjones/sketches/Vml2NWaIU) - Adrian
+* [Sound Board](https://editor.p5js.org/FProph/sketches/MyyKztva1) - Nathaniel
+* [Lazy Days](https://editor.p5js.org/rdnotebook/sketches/V04roF9jN) - Robert
+* [Cat Draw](https://editor.p5js.org/nighted/sketches/4k4rAad0S) - Victor
+* https://editor.p5js.org/tangyiiyuan/sketches/qB6V85715 - Ewan
+
+#### Questions
+* I tried to use a for loop to load 3 random images, but it showed the same 3 random images. How should I use a for loop to load different random images? Can I define a function to refresh the webpage to get new random images rather than press the play button in the p5 editor? How can I only loop the background color but not affects the images?
+
+
+### Homework #3 Due: September 21
+* [NaN Bubble](https://editor.p5js.org/Wenjun/sketches/TYaCdtpUl) - Wenjun
+* [Bouncing random circles] (https://editor.p5js.org/adrianrjones/sketches/-RQ3cSyzZ) - Adrian
+* [Rainy Day](https://editor.p5js.org/FProph/sketches/sb6I3dO3D) - Nathaniel
+* [The Dog Is Not Lazy, The Dog Is Just Tired](https://editor.p5js.org/rdnotebook/sketches/uRhOtgz_c) - Robert
+* [circles and squares](https://editor.p5js.org/nighted/full/9hwQuvvlo) - Victor
+*  https://editor.p5js.org/tangyiiyuan/sketches/gSj-1QPw8 - Ewan
+
+#### Questions
+* I tried to change the background color from black to white then rebounce to black as a loop. It was not successful and accidentally I got the current effect. It looks cool but I don't know what's happening. The console.log shows "NaN"  - Wenjun
+
 
 ### Homework #2 Due: September 14
 * [Link text](link) - Name
@@ -27,25 +45,16 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * I use getLevel() to get data from the audio base on volume. Can I get data from the audio base on the pitch as well? - Wenjun
 
 
-### Homework #3 Due: September 21
-* [NaN Bubble](https://editor.p5js.org/Wenjun/sketches/TYaCdtpUl) - Wenjun
-* [Bouncing random circles] (https://editor.p5js.org/adrianrjones/sketches/-RQ3cSyzZ) - Adrian
-* [Rainy Day](https://editor.p5js.org/FProph/sketches/sb6I3dO3D) - Nathaniel
-* [The Dog Is Not Lazy, The Dog Is Just Tired](https://editor.p5js.org/rdnotebook/sketches/uRhOtgz_c) - Robert
-* [circles and squares](https://editor.p5js.org/nighted/full/9hwQuvvlo) - Victor
-*  https://editor.p5js.org/tangyiiyuan/sketches/gSj-1QPw8 - Ewan
+### Homework #1 Due: September 7
+* [Link text](link) - Name
+* [GB GeoPsychoPseudoLandscape](https://editor.p5js.org/eltib22/sketches/UicxgytAl) - GB
+* [https://editor.p5js.org/Wenjun/sketches/dbngGu5-m](https://editor.p5js.org/Wenjun/sketches/dbngGu5-m) - Wenjun
+* [https://editor.p5js.org/adrianrjones/sketches/9QAaA2qXc](https://editor.p5js.org/adrianrjones/sketches/9QAaA2qXc) - Adrian
+* [https://editor.p5js.org/FProph/sketches/m3sMKnzYl](https://editor.p5js.org/FProph/sketches/m3sMKnzYl) - NAP
+* [Faces](https://editor.p5js.org/nighted/full/zMrxfGs5x) - Victor
+* [Geometric Landscape #3](https://editor.p5js.org/rdnotebook/sketches/Hb_F2oZoC) - Robert
+* https://editor.p5js.org/tangyiiyuan/sketches/4YKF-Pj3I - Ewan
 
 #### Questions
-* I tried to change the background color from black to white then rebounce to black as a loop. It was not successful and accidentally I got the current effect. It looks cool but I don't know what's happening. The console.log shows "NaN"  - Wenjun
+* My question - Name
 
-
-### Homework #4 Due: September 28
-* [Random Animals With Random Sounds](https://editor.p5js.org/Wenjun/sketches/OzXhY4HMh) - Wenjun
-* [Image overlay using random images from picsum](https://editor.p5js.org/adrianrjones/sketches/Vml2NWaIU) - Adrian
-* [Sound Board](https://editor.p5js.org/FProph/sketches/MyyKztva1) - Nathaniel
-* [Lazy Days](https://editor.p5js.org/rdnotebook/sketches/V04roF9jN) - Robert
-* [Cat Draw](https://editor.p5js.org/nighted/sketches/4k4rAad0S) - Victor
-* https://editor.p5js.org/tangyiiyuan/sketches/qB6V85715 - Ewan
-
-#### Questions
-* I tried to use a for loop to load 3 random images, but it showed the same 3 random images. How should I use a for loop to load different random images? Can I define a function to refresh the webpage to get new random images rather than press the play button in the p5 editor? How can I only loop the background color but not affects the images?
