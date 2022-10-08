@@ -4,7 +4,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * 
 
 #### Questions
-* I was trying to copy the code with the bubbles that the guy in the Coding Train videos was using because I thought it would help me understand better if I wrote each bit of code out myself and then tweaked it piece by piece. However, when I got to a certain point (not very far), I got an error that said "bubble is not a constructor." My code looked exactly like the Coding Train guy's code but I kept getting the same error and have no idea why. I tried to look it up but didn't find anything that answered my question as to why that came up at all. I was trying to avoid copy/pasting but I just ended up with another fun new error machine. -RD
+*
 
 
 ### Homework #4 Due: September 28
