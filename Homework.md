@@ -2,6 +2,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 
 ### Homework #5 Due: October 12
 * [Random Animals With Random Sounds Level 2](https://editor.p5js.org/Wenjun/sketches/sVs7-_0MI) - Wenjun 
+* [Sound Board - Part 2](https://editor.p5js.org/FProph/sketches/lQ5oxt_s-) - Nathaniel
 
 #### Questions
 *
