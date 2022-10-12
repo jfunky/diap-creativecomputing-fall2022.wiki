@@ -4,7 +4,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * [Random Animals With Random Sounds Level 2](https://editor.p5js.org/Wenjun/sketches/sVs7-_0MI) - Wenjun 
 * [Sound Board - Part 2](https://editor.p5js.org/FProph/sketches/lQ5oxt_s-) - Nathaniel
 * [Bouncing random circles that change colors when you click on them](https://editor.p5js.org/adrianrjones/sketches/9vGIh_7lv) - Adrian
-* [transmuted trails] (https://editor.p5js.org/rdnotebook/sketches/T-PC0fXjO) - Robert
+* [transmuted trails](https://editor.p5js.org/rdnotebook/sketches/T-PC0fXjO) - Robert
 
 #### Questions
 *
