@@ -6,6 +6,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * [Bouncing random circles that change colors when you click on them](https://editor.p5js.org/adrianrjones/sketches/9vGIh_7lv) - Adrian
 * [transmuted trails](https://editor.p5js.org/rdnotebook/sketches/T-PC0fXjO) - Robert
 *  https://editor.p5js.org/tangyiiyuan/full/ignbEUHKC - Ewan
+* [cats draw] (https://editor.p5js.org/nighted/sketches/O5xfNyOmm) - Victor
 #### Questions
 *
 
