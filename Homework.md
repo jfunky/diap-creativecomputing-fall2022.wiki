@@ -6,6 +6,10 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * 1. I want to use the real cryptocurrency market API for the data, but it needs to use "curl" to get data. How to do that in p5js? API Doc: https://docs.cryptowat.ch/rest-api p5js sample: https://editor.p5js.org/Wenjun/sketches/WpKSUwttP (it shows "Failed to fetch") The same situation with this API for random number: https://www.randomnumberapi.com/
   2. In the Visualizing Real-Time Data homework, line 22. There should be a "let" command in the for loop, but with the "let" command, it shows a series of errors. It works well without the "let" command... - Wenjun
 
+* [Cat shop](https://editor.p5js.org/nighted/sketches/uPPBsgITX) - Victor
+1. I wanted to create a way to choose the image you draw with and change it using a variable based on position but I had issues with it, this is something I would like to try to work on more.  
+2. Is there a way for me to connect a key pressed to a size, transparency or hue variable that I can increate and decrease by a single unit based on 2 different pressed keys, to make an image like a brush on photoshop?
+
 
 ### Homework #5 Due: October 12
 * [Random Animals With Random Sounds Level 2](https://editor.p5js.org/Wenjun/sketches/sVs7-_0MI) - Wenjun 
