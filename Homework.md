@@ -5,7 +5,7 @@ Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links 
 * [Morph Adjustments](https://editor.p5js.org/FProph/sketches/4bpprKlS8) - Nathaniel
 * https://editor.p5js.org/tangyiiyuan/full/GUEyZvWPJ - Ewan
 * [Frame Diffusion (Multi-Lag)](https://editor.p5js.org/rdnotebook/sketches/4SCU-yUvB) - Robert
-* [AsksY Black Hero Stars Array (https://editor.p5js.org/eltib22/sketches/qZjJ1CJIn) - GB
+* [AsksY Black Hero Stars Array] (https://editor.p5js.org/eltib22/sketches/qZjJ1CJIn) - GB
 #### Questions
 * 1. I want to use the real cryptocurrency market API for the data, but it needs to use "curl" to get data. How to do that in p5js? API Doc: https://docs.cryptowat.ch/rest-api p5js sample: https://editor.p5js.org/Wenjun/sketches/WpKSUwttP (it shows "Failed to fetch") The same situation with this API for random number: https://www.randomnumberapi.com/
   2. In the Visualizing Real-Time Data homework, line 22. There should be a "let" command in the for loop, but with the "let" command, it shows a series of errors. It works well without the "let" command... - Wenjun
