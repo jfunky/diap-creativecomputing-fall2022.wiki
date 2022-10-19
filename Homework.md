@@ -1,6 +1,9 @@
 Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links & any questions!
 
 ### Homework #6 Due: October 19
+* [Visualizing Real-Time Data](https://editor.p5js.org/Wenjun/sketches/1KYmfAjxL) - Wenjun
+#### Questions
+* 1. I want to use the real cryptocurrency market API for the data, but it needs to use "curl" to get data. How to do that in p5js? API Doc: https://docs.cryptowat.ch/rest-api p5js sample: https://editor.p5js.org/Wenjun/sketches/WpKSUwttP
 
 
 ### Homework #5 Due: October 12
