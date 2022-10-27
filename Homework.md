@@ -1,5 +1,8 @@
 Welcome to the diap-creativecomputing-fall2022 wiki! This is for homework links & any questions!
 
+### Video Documentation October 26
+* [Bellon_Arduino_ElG](https://sites.google.com/view/bellon-arduino-elg/home) - GB
+
 ### Homework #6 Due: October 19
 * [Visualizing Real-Time Data](https://editor.p5js.org/Wenjun/sketches/1KYmfAjxL) - Wenjun
 * [Morph Adjustments](https://editor.p5js.org/FProph/sketches/4bpprKlS8) - Nathaniel
